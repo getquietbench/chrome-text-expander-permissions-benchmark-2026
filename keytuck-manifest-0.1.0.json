@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Keytuck – Local Text Expander",
+  "description": "Save reusable replies in Chrome. Find a snippet, fill in the details and insert it. Keep 30 free forever, with no account.",
+  "version": "0.1.0",
+  "icons": {
+    "16": "icon/16.png",
+    "32": "icon/32.png",
+    "48": "icon/48.png",
+    "128": "icon/128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Space",
+        "mac": "Alt+Space"
+      }
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Keytuck",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "open_in_tab": false,
+    "page": "options.html"
+  }
+}
