@@ -1,6 +1,10 @@
 # Chrome Text Expander Permissions Benchmark (December 2026)
 
-Reproducible Manifest V3 permissions audit of 10 Chrome text expander and canned-response extensions. Nine listings were extracted directly from public Chrome Web Store CRX3 packages on `2026-12-09`; Keytuck `v0.1.0` (submitted, pending Chrome Web Store review) was audited from its release ZIP manifest.
+> **Quick Links (No Account Required)**
+> - **Install Keytuck (3 MV3 Permissions)**: [Chrome Web Store (Live)](https://chromewebstore.google.com/detail/maphkimodglmfledinengelpkghggjah) · [Firefox Add-ons (Live)](https://addons.mozilla.org/en-US/firefox/addon/keytuck/)
+> - **Try in Your Browser**: [No-Signup Live Sandbox](https://getquietbench.com/) · [Offline 7-Format Snippet Converter](https://getquietbench.com/tools/snippet-converter/) (TextExpander XML, Text Blaze, Espanso, Alfred, CSV, Markdown, Keytuck JSON)
+
+Reproducible Manifest V3 permissions audit of 10 Chrome text expander and canned-response extensions. Nine listings were extracted directly from public Chrome Web Store CRX3 packages on `2026-12-09`; Keytuck `v0.1.0` (now live on [Chrome Web Store](https://chromewebstore.google.com/detail/maphkimodglmfledinengelpkghggjah) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keytuck/)) was audited from its `v0.1.0` release ZIP manifest.
 
 | Extension | Version | Updated | MV | API Permissions | Host / Content Script Site Access | Broad All-URLs |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -13,7 +17,7 @@ Reproducible Manifest V3 permissions audit of 10 Chrome text expander and canned
 | Briskine | `8.4.8` | 2026-12-08 | 3 | 6 | `host_permissions: http://*/*, https://*/*`; content scripts `http/https` | Yes |
 | Canned Replies | `3.0.0` | 2022-12-18 | 3 | 4 | `host_permissions: mail.google.com`; content scripts `http://*/*, https://*/*` | Yes |
 | Free Auto Text Expander | `4.2` | 2026-07-01 | 3 | 2 | `host_permissions: []`; content scripts `<all_urls>` | Yes |
-| Keytuck (local release ZIP) | `0.1.0` | 2026-12-08 | 3 | 3 | `host_permissions: []`; content scripts `[]` | No |
+| [Keytuck](https://chromewebstore.google.com/detail/maphkimodglmfledinengelpkghggjah) (release ZIP / live `v0.1.0`) | `0.1.0` | 2026-12-08 | 3 | 3 | `host_permissions: []`; content scripts `[]` | No |
 
 ## Key Findings (Measured on `2026-12-09`)
 
@@ -52,7 +56,7 @@ Keytuck facts (as of December 2026): `30 free local snippets · $19 one-time (3 
 
 All template packs below run locally in the browser and export standard JSON compatible with Keytuck and other snippet tools via the offline converter:
 
-- [Offline 5-Format Snippet Converter](https://getquietbench.com/tools/snippet-converter/) (Keytuck JSON, CSV, Markdown, Espanso YAML, Alfred JSON + `#pack=` URL-hash sharing)
+- [Offline 7-Format Snippet Converter](https://getquietbench.com/tools/snippet-converter/) (TextExpander `.textexpander` XML, Text Blaze JSON/CSV/snippet, Keytuck JSON, CSV, Markdown, Espanso YAML, Alfred `.alfredsnippets` + `#pack=` URL-hash sharing)
 - [Shopify Support Templates (12 templates)](https://getquietbench.com/tools/shopify-support-templates/)
 - [Zendesk Support Macros (12 templates)](https://getquietbench.com/tools/zendesk-support-macros/)
 - [Recruiting Outreach Templates (12 templates)](https://getquietbench.com/tools/recruiting-outreach-templates/)
