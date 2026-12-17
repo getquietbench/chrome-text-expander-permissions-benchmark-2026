@@ -1,0 +1,14 @@
+{
+  "name": "chrome-extension-privacy-audit",
+  "version": "1.0.0",
+  "description": "Reproducible Manifest V3 CRX3 permissions auditor & 10-extension text expander privacy benchmark (zero dependencies).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/audit-crx.test.mjs",
+    "audit:benchmark": "node audit-crx.mjs --verify-benchmark"
+  }
+}
