@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-09T13:11:31.425Z",
+  "chrome_prod_version": "152.0.0.0",
+  "all_urls_definition": "true when permissions, host_permissions, or content_scripts[].matches includes <all_urls>, *://*/*, http://*/*, or https://*/*",
+  "summary": {
+    "total_extensions": 10,
+    "cws_crx_verified_count": 9,
+    "mv3_count": 10,
+    "has_all_urls_count": 9,
+    "without_all_urls_count": 1,
+    "min_permissions_count": 2,
+    "median_permissions_count": 7.5,
+    "max_permissions_count": 13
+  },
+  "extensions": [
+    {
+      "name": "Magical",
+      "manifest_name": "Magical: Text Expander & Autofill",
+      "cws_id": "iibninhmiggehlcdolcilmhacighjamp",
+      "store_url": "https://chromewebstore.google.com/detail/iibninhmiggehlcdolcilmhacighjamp",
+      "version": "3.119.2",
+      "updated_date": "2026-12-09",
+      "manifest_version": 3,
+      "permissions": [
+        "alarms",
+        "clipboardRead",
+        "contextMenus",
+        "cookies",
+        "notifications",
+        "offscreen",
+        "scripting",
+        "search",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "windows"
+      ],
+      "host_permissions": [
+        "<all_urls>"
+      ],
+      "content_script_matches": [
+        "file:///*",
+        "http://*/*",
+        "https://*/*",
+        "https://docs.google.com/spreadsheets/*",
+        "https://heyautofill.webflow.io/*",
+        "https://www.getmagical.com/*"
+      ],
+      "optional_permissions": [
+        "downloads",
+        "webRequest"
+      ],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:10:49.235Z"
+    },
+    {
+      "name": "Text Blaze",
+      "manifest_name": "Text Blaze: Templates and Snippets",
+      "cws_id": "idgadaccgipmpannjkmfddolnnhmeklj",
+      "store_url": "https://chromewebstore.google.com/detail/idgadaccgipmpannjkmfddolnnhmeklj",
+      "version": "3.3.21",
+      "updated_date": "2026-11-20",
+      "manifest_version": 3,
+      "permissions": [
+        "clipboardRead",
+        "clipboardWrite",
+        "contextMenus",
+        "offscreen",
+        "scripting",
+        "storage",
+        "tabs",
+        "unlimitedStorage"
+      ],
+      "host_permissions": [
+        "<all_urls>"
+      ],
+      "content_script_matches": [
+        "<all_urls>"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:10:55.311Z"
+    },
+    {
+      "name": "TextExpander",
+      "manifest_name": "TextExpander: Keyboard Shortcuts & Templates",
+      "cws_id": "mmfhhfjhpadoefoaahomoakamjcfcoil",
+      "store_url": "https://chromewebstore.google.com/detail/mmfhhfjhpadoefoaahomoakamjcfcoil",
+      "version": "847.11",
+      "updated_date": "2026-12-08",
+      "manifest_version": 3,
+      "permissions": [
+        "clipboardRead",
+        "clipboardWrite",
+        "contextMenus",
+        "nativeMessaging",
+        "notifications",
+        "offscreen",
+        "scripting",
+        "storage",
+        "tabs"
+      ],
+      "host_permissions": [
+        "<all_urls>"
+      ],
+      "content_script_matches": [
+        "<all_urls>",
+        "https://api.textexpander.com/ssoChrome*",
+        "https://go.textexpander.com/*"
+      ],
+      "optional_permissions": [
+        "downloads"
+      ],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:10:57.248Z"
+    },
+    {
+      "name": "Briskine",
+      "manifest_name": "Briskine: Email templates for Gmail™",
+      "cws_id": "lmcngpkjkplipamgflhioabnhnopeabf",
+      "store_url": "https://chromewebstore.google.com/detail/lmcngpkjkplipamgflhioabnhnopeabf",
+      "version": "8.4.8",
+      "updated_date": "2026-12-08",
+      "manifest_version": 3,
+      "permissions": [
+        "contextMenus",
+        "scripting",
+        "sidePanel",
+        "storage",
+        "tabs",
+        "unlimitedStorage"
+      ],
+      "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "content_script_matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:15.565Z"
+    },
+    {
+      "name": "FlyMSG",
+      "manifest_name": "FlyMSG: AI Writer, Autofill Text Expander & Grammar Checker",
+      "cws_id": "giidlnpcdhcldhfccdhkaicefhpokghc",
+      "store_url": "https://chromewebstore.google.com/detail/giidlnpcdhcldhfccdhkaicefhpokghc",
+      "version": "3.7.23",
+      "updated_date": "2026-09-17",
+      "manifest_version": 3,
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "clipboardRead",
+        "clipboardWrite",
+        "contextMenus",
+        "management",
+        "notifications",
+        "scripting",
+        "storage",
+        "tabs",
+        "webNavigation"
+      ],
+      "host_permissions": [
+        "*://*/*"
+      ],
+      "content_script_matches": [
+        "*://docs.google.com/document/*",
+        "<all_urls>",
+        "https://*.mcas.ms/*",
+        "https://m365.cloud.microsoft/*",
+        "https://outlook.cloud.microsoft/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/mail/*",
+        "https://outlook.office365.com/mail/*",
+        "https://outlook/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:19.535Z"
+    },
+    {
+      "name": "Typedesk",
+      "manifest_name": "typedesk Canned Responses",
+      "cws_id": "haddgijkelkjimhdhgaopfcjhnoipimj",
+      "store_url": "https://chromewebstore.google.com/detail/haddgijkelkjimhdhgaopfcjhnoipimj",
+      "version": "4.1.1",
+      "updated_date": "2026-11-25",
+      "manifest_version": 3,
+      "permissions": [
+        "activeTab",
+        "clipboardRead",
+        "clipboardWrite",
+        "contextMenus",
+        "notifications",
+        "scripting",
+        "storage",
+        "tabs"
+      ],
+      "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "content_script_matches": [
+        "<all_urls>"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:22.187Z"
+    },
+    {
+      "name": "Auto Text Expander (Text Shortcuts)",
+      "manifest_name": "Auto Text Expander: Text Shortcuts & Snippets",
+      "cws_id": "eppglcmjflhhbkicnlhnnpkplniokckl",
+      "store_url": "https://chromewebstore.google.com/detail/eppglcmjflhhbkicnlhnnpkplniokckl",
+      "version": "2.2.0",
+      "updated_date": "2026-11-06",
+      "manifest_version": 3,
+      "permissions": [
+        "clipboardRead",
+        "clipboardWrite",
+        "contextMenus",
+        "offscreen",
+        "scripting",
+        "storage",
+        "unlimitedStorage"
+      ],
+      "host_permissions": [
+        "*://*/*"
+      ],
+      "content_script_matches": [
+        "<all_urls>",
+        "https://docs.google.com/document/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:23.488Z"
+    },
+    {
+      "name": "Free Auto Text Expander",
+      "manifest_name": "Free Auto Text Expander for Google Chrome™",
+      "cws_id": "dnppahfbgjfocdedfhmgclgpicenjolg",
+      "store_url": "https://chromewebstore.google.com/detail/dnppahfbgjfocdedfhmgclgpicenjolg",
+      "version": "4.2",
+      "updated_date": "2026-07-01",
+      "manifest_version": 3,
+      "permissions": [
+        "clipboardRead",
+        "storage"
+      ],
+      "host_permissions": [],
+      "content_script_matches": [
+        "<all_urls>"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:24.925Z"
+    },
+    {
+      "name": "Canned Replies",
+      "manifest_name": "Canned Replies",
+      "cws_id": "ddoijapfgfbaaehaegnddlbnmcbngkpi",
+      "store_url": "https://chromewebstore.google.com/detail/ddoijapfgfbaaehaegnddlbnmcbngkpi",
+      "version": "3.0.0",
+      "updated_date": "2022-12-18",
+      "manifest_version": 3,
+      "permissions": [
+        "activeTab",
+        "clipboardWrite",
+        "contextMenus",
+        "storage"
+      ],
+      "host_permissions": [
+        "https://mail.google.com/*"
+      ],
+      "content_script_matches": [
+        "http://*/*",
+        "https://*/*",
+        "https://mail.google.com/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "has_all_urls": true,
+      "verification_method": "cws_crx3_manifest_extract",
+      "checked_at_utc": "2026-12-09T13:11:26.716Z"
+    },
+    {
+      "name": "Keytuck",
+      "manifest_name": "Keytuck – Local Text Expander",
+      "cws_id": "maphkimodglmfledinengelpkghggjah",
+      "store_url": "https://chromewebstore.google.com/detail/maphkimodglmfledinengelpkghggjah",
+      "store_listing_status": "submitted_pending_review",
+      "version": "0.1.0",
+      "updated_date": "2026-12-08",
+      "manifest_version": 3,
+      "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+      ],
+      "host_permissions": [],
+      "content_script_matches": [],
+      "optional_permissions": [],
+      "optional_host_permissions": [],
+      "has_all_urls": false,
+      "verification_method": "local_release_zip_manifest",
+      "checked_at_utc": "2026-12-09T13:11:31.424Z"
+    }
+  ]
+}

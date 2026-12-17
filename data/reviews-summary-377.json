@@ -1,1 +1,57 @@
-{}
+{
+  "schema_version": "1.0",
+  "sampled_at_utc": "2026-12-11",
+  "methodology": "Public English 1-star and 2-star Chrome Web Store reviews sampled across 4 major text expanders. All author identifiers removed. Reviews may match multiple pain categories.",
+  "total_reviews": 377,
+  "star_breakdown": {
+    "one_star": 287,
+    "two_star": 90
+  },
+  "by_extension": [
+    { "name": "Magical", "total": 314, "one_star": 237, "two_star": 77 },
+    { "name": "Scribe", "total": 32, "one_star": 26, "two_star": 6 },
+    { "name": "Text Blaze", "total": 19, "one_star": 13, "two_star": 6 },
+    { "name": "TextExpander", "total": 12, "one_star": 11, "two_star": 1 }
+  ],
+  "pain_clusters": [
+    { "rank": 1, "theme": "Paywalls / cut free limits / price hikes", "count": 114, "share_pct": 30.2 },
+    { "rank": 2, "theme": "Broken triggers / form conflicts / update regressions", "count": 113, "share_pct": 30.0 },
+    { "rank": 3, "theme": "Intrusive AI popups / floating overlays", "count": 54, "share_pct": 14.3 },
+    { "rank": 4, "theme": "Forced account sign-up to use or export", "count": 42, "share_pct": 11.1 },
+    { "rank": 5, "theme": "Privacy / broad site access / banking login interference", "count": 41, "share_pct": 10.9 },
+    { "rank": 6, "theme": "Subscription cancellation friction / unresponsive support", "count": 30, "share_pct": 8.0 },
+    { "rank": 7, "theme": "Export lock-in / lost template libraries", "count": 27, "share_pct": 7.2 }
+  ],
+  "anonymized_quotes": [
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "Privacy / banking interference",
+      "quote": "Since today (or maybe yesterday), this extension interferes with my online banking login — validation codes no longer match."
+    },
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "Export lock-in",
+      "quote": "App won't allow for export of templates but are completely fine with importing."
+    },
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "Forced account sign-up",
+      "quote": "Why do I need to 'sign up' to have an autocomplete feature work in Chrome?"
+    },
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "AI bloat & daily limits",
+      "quote": "This was great until the AI started to creep its way in. I tolerated this since it was so useful until the 20 per day limit was implemented."
+    },
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "Export gated by login",
+      "quote": "Totally unusable. I can't export my templates into a simple text file without having to sign up."
+    },
+    {
+      "source": "Magical (1-star, Dec 2026 sample)",
+      "theme": "Cancellation friction",
+      "quote": "Can't cancel subscription and getting no response at all to my emails from their customer support!"
+    }
+  ]
+}
